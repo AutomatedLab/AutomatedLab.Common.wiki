@@ -1,0 +1,13 @@
+## Get-TfsBuildDefinition
+## Get-TfsBuildDefinitionTemplate
+## Get-TfsBuildStep
+## New-TfsBuildDefinition
+## Get-TfsAccessTokenString
+## Get-TfsAgentPool
+## Get-TfsProcessTemplate
+## Get-TfsProject
+## New-TfsProject
+## Set-TfsProject
+## Get-TfsAgentQueue
+## New-TfsAgentQueue
+## Get-TfsGitRepository
