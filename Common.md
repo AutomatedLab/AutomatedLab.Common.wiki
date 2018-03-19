@@ -1,4 +1,3 @@
-# Common cmdlets
 The following cmdlets can help you in all kinds of situations.
 ## Add-AccountPrivilege
 ## Add-FunctionToPSSession
