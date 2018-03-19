@@ -1,0 +1,11 @@
+## Add-CATemplateStandardPermission
+## Add-Certificate2
+## Enable-AutoEnrollment
+## Find-CertificateAuthority
+## Get-CaTemplate
+## Get-Certificate2
+## Get-NextOid
+## New-CaTemplate
+## Publish-CaTemplate
+## Request-Certificate
+## Test-CaTemplate
